@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Feedback form / 의견 보내기
+    url: https://bird-beta.pages.dev/#feedback
+    about: No GitHub account needed. GitHub 계정이 없어도 돼요.

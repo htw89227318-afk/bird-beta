@@ -1,0 +1,14 @@
+name: Feedback / 의견
+description: Tell me what broke, what was confusing, or what you want. 한국어로 써도 돼요.
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What were you doing, and what happened? / 무엇을 하다가 어떻게 됐나요?
+      description: Please don't include passwords or private chats. / 비밀번호나 개인적인 대화는 적지 마세요.
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version (optional) / 맥 종류와 macOS 판 (안 적어도 돼요)
